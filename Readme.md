@@ -12,3 +12,4 @@ Was ist mit deinem Leben außerhalb des Codes? Homeoffice, Flexible Arbeitszeite
 
 Worauf wartest du? Bewerbe dich jetzt!
 Deine Code, deine Entscheidung, deine Zukunft!
+
