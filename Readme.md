@@ -1,6 +1,6 @@
 Du willst nicht nur zusehen, wie der Code läuft? 
 Du willst ihn selbst schreiben? 
-Dann ist JIKU dein Spielfeld.
+Dann ist JIKU genau dein Spielfeld.
 
 Bei uns wächst du Schritt für Schritt von der Einarbeitung bis zu echten Kundenprojekten. 
 Als Fachinformatiker durchläufst du mehrere Stationen vom Softwarevertrieb über den Support bis hin zur echten Softwareentwicklung. Im 2. Lehrjahr übernimmst du mehr Verantwortung, im 3. Lehrjahr arbeitest du an echten Kundenprojekten. So lernst du das Unternehmen kennen und findest heraus, was dich begeistert. Du entwickelst Lösungen, die Kunden täglich nutzen. Dein Code landet also nicht nur in der Schublade, sondern bei echten Kunden. 
